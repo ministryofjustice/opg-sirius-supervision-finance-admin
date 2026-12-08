@@ -3,7 +3,7 @@ module github.com/ministryofjustice/opg-sirius-supervision-finance-admin
 go 1.27.3
 
 require (
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/ministryofjustice/opg-go-common v1.166.0
 	github.com/stretchr/testify v1.12.1
 	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.72.0
