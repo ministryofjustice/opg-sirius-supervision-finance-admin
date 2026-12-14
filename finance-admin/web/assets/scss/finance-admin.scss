@@ -96,6 +96,10 @@ $moj-assets-path: "/supervision/finance-admin/assets/";
   cursor:pointer;
 }
 
+.govuk-footer__crown {
+  margin-bottom: 5px;
+}
+
 .govuk-footer {
   border-top: 10px solid;
   border-top-color: govuk-functional-colour("brand");
